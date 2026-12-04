@@ -678,9 +678,6 @@
           document.getElementById( 'onlineCount' ).textContent = data.presence_count;
           document.getElementById( 'sidebarOnline' ).textContent = `${data.presence_count} members online`;
         }
-        if ( data.instant_invite ) {
-          document.getElementById( 'discordInviteBtn' ).href = data.instant_invite;
-        }
       } catch ( err ) {
         console.log( 'Discord widget unavailable or disabled.' );
       }
